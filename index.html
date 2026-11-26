@@ -13,20 +13,17 @@
 <body>
 	<header class="cabecalho">
 		<div class="container cabecalho-conteudo">
-			<a class="marca" href="#inicio" arial-label="Pruma - Início">Pruma</a>
+
+			<img class="logo" src="img/logo.png" alt="">
 
 			<nav class="menu" arial-label="Navegação principal">
-				<ul>
-					<li><a href="#inicio">Início</a></li>
-					<li><a href="#desafio">Desafio</a></li>
-					<li><a href="#tecnologia">Tecnologia</a></li>
-					<li><a href="#como_funciona">Como funciona</a></li>
-				</ul>
+				<a href="#inicio">Início</a>
+				<a href="#desafio">Desafio</a>
+				<a href="#tecnologia">Tecnologia</a>
+				<a href="#como_funciona">Como funciona</a>
 			</nav>
 		</div>
-	</header>
 
-	<main>
 		<section class="abertura" id="inicio" aria-labelledby="titulo-principal">
 			<div class="inicio-texto">
 				<div>
@@ -35,12 +32,16 @@
 
 					<p class="frase-principal">Os mares são imprevisíveis. A navegação não precisa ser.</p>
 					<p class="citacao">"A ciência do equilíbrio. A segurança da navegação"</p>
-					<p>A Pruma reúne análise de cordas e organização de cargas para antecipar riscos e apoiar decisões mais seguras a bordo</p>
-					<a class="botao" href="#sobre">Conheça a Pruma</a>
-					<img src="navio.png" alt="Embarcação das Grandes Navegações">
+					<p>A Pruma reúne análise de cordas e organização de cargas 
+						para antecipar riscos e apoiar decisões mais seguras a bordo</p>
+					<a class="botao" href="#sobre">Conheça agora!</a>
 				</div>
 			</div>
 		</section>
+
+	</header>
+
+	<main>
 		<section>
 			<div class="sobre" id="sobre">
 				<p class="subtitulo">Nossa proposta</p>
@@ -96,9 +97,37 @@
 		</section>
 		<section id="funcionamento">
 			<p class="subtitulo">Capítulo II</p>
-			<h2>Da </h2>
+			<h2>Da observação à prevenção.</h2>
+			<div class="cards">
+				<div class="card">
+					<h3>01.Coleta</h3>
+					<p>Coleta de informações sobre as cordas, mercadorias e condições do navio</p>
+				</div>
+
+				<div class="card">
+					<h3>02.Análise</h3>
+					<p>Processamento dos dados para identificar possíveis riscos.</p>
+				</div>
+
+				<div class="card">
+					<h3>03.Prevenção</h3>
+					<p>Apresentação de informações e recomendações preventivas.</p>
+				</div>
+			</div>
+		</section>
+		<section class="final">
+			<p class="subtitulo">Uma nova jornada</p>
+			<h2>O futuro da navegação começa com o equilíbrio.</h2>
+			<p>Tecnologia e prevenção navegando na mesma direção</p>
+			<a class="botao" href="#inicio">Voltar ao início</a>
 		</section>
 	</main>
+
+	<footer>
+		<div class="logo">PRUMA</div>
+		<p>A ciência do equilíbrio.</p>
+		<p>2026 PRUMA - Projeto de segurança marítima.</p>
+	</footer>
 
 	<script src="js/sccript.js"></script>
 </body>
