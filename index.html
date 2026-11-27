@@ -47,6 +47,10 @@
 				<p class="subtitulo">Nossa proposta</p>
 				<h2>Prever para proteger</h2>
 				<p>Inspirada nos desafios das Grandes Navegações, a PRUMA é uma proposta de sistema inteligente que busca identificar riscos relacionados às cordas, à distribuição de mercadorias e à estabilidade das embarcações.</p>
+				<button class="botao" onclick="mostrarTexto()">
+					Saiba mais
+				</button>
+				<p id="informacao"></p>
 			</div>
 		</section>
 		<section id="desafio">
@@ -56,16 +60,19 @@
 		
 			<div class="cards">
 				<div class="card">
+					<img class="icone" src="img/corda.png" alt="">
 					<span class="numero">I</span>
 					<h3>Rompimento de cordas</h3>
 					<p>O desgaste e a tensão excessiva podem comprometer a resistência das cordas</p>
 				</div>
 				<div class="card">
+					<img class="icone" src="img/caixa.png" alt="">
 					<span class="numero">II</span>
 					<h3>Desequilíbrio de cargas</h3>
 					<p>A distribuição inadequada das mercadorias pode prejudicar a estabilidade do navio</p>
 				</div>
 				<div class="card">
+					<img class="icone" src="img/estrutura.png" alt="">
 					<span class="numero">III</span>
 					<h3>Riscos estruturais</h3>
 					<p>Sobrecargas e desequilíbros podem contribuir para danos estruturais e acidentes marítimos</p>
@@ -75,23 +82,28 @@
 		<section class="tecnologia" id="tecnologia">
 			<h2>Inteligência a bordo</h2>
 			<p>Conheça as principais funcionalidades propostas pela PRUMA</p>
-			<div class="cards">
-				<div class="card">
-					<span class="numero">I</span>
-					<h3>Análise preditiva</h3>
-					<p>Avaliação das condições das cordas, consideirando tensão, resistência e desgaste.</p>
-				</div>
+			<div class="tecnologia-conteudo">
+				<div class="cards2">
+					<div class="card">
+						<span class="numero">I</span>
+						<h3>Análise preditiva</h3>
+						<p>Avaliação das condições das cordas, consideirando tensão, resistência e desgaste.</p>
+					</div>
 
-				<div class="card">
-					<span class="numero">II</span>
-					<h3>Distribuição de peso</h3>
-					<p>Organização das caixas de mercadorias para auxiliar no equilíbrio da embarcação.</p>
-				</div>
+					<div class="card">
+						<span class="numero">II</span>
+						<h3>Distribuição de peso</h3>
+						<p>Organização das caixas de mercadorias para auxiliar no equilíbrio da embarcação.</p>
+					</div>
 
-				<div class="card">
-					<span class="numero">III</span>
-					<h3>Prevenção de riscos</h3>
-					<p>Identificação de condições de risco para apoiar decisões preventivas</p>
+					<div class="card">
+						<span class="numero">III</span>
+						<h3>Prevenção de riscos</h3>
+						<p>Identificação de condições de risco para apoiar decisões preventivas</p>
+					</div>
+				</div>
+				<div>
+					<img class="tecnologia-imagem" src="img/tec3.png" alt="">
 				</div>
 			</div>
 		</section>
@@ -115,6 +127,26 @@
 				</div>
 			</div>
 		</section>
+
+		<section class="simulador">
+			<h2>O equilíbrio a bordo</h2>
+			<p>Descubra como a distribuição de cargas pode
+				 influenciar o equilíbrio de uma embarcação</p>
+
+			<label>Peso à esquerda (kg):</label>
+			<input type="number" id="esquerda" min="0">
+
+			<label>Peso à direita (kg):</label>
+			<input type="numer" id="direita" min="0">
+
+			<button class="botao" onclick="verificarEquilibrio()">
+				Verificar equilíbrio
+			</button>
+
+			<p id="resultado"></p>
+
+		</section>
+		
 		<section class="final">
 			<p class="subtitulo">Uma nova jornada</p>
 			<h2>O futuro da navegação começa com o equilíbrio.</h2>
@@ -124,11 +156,10 @@
 	</main>
 
 	<footer>
-		<div class="logo">PRUMA</div>
 		<p>A ciência do equilíbrio.</p>
 		<p>2026 PRUMA - Projeto de segurança marítima.</p>
 	</footer>
 
-	<script src="js/sccript.js"></script>
+	<script src="js/script.js"></script>
 </body>
 </html>

@@ -84,6 +84,11 @@ p{
     margin-bottom: 20px;
 }
 
+.icone{
+    width: 200px;
+    align-items: center;
+    margin-left: 191px;
+}
 
 .inicio{
     display: flex;
@@ -187,8 +192,30 @@ p{
     margin-top: 30px;
 }
 
+.cards2{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 40%;
+}
+
+.cards2 .card{
+    width: 100%;
+    min-height: auto;
+    height: auto;
+    padding: 20px;
+    text-align: left;
+    border: none;
+    border-left: 3px solid #b08d46;
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+
 .card{
     flex: 1;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
     min-width: 230px;
     padding: 25px;
     background-color: #f5eddb;
@@ -208,6 +235,20 @@ p{
 .tecnologia{
     background-color: #173d45;
     color: #f5eddb;
+    padding: 60px 5%;
+}
+
+.tecnologia-conteudo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.tecnologia-imagem{
+    width: 57%;
+    height: auto;
+    display: block;
 }
 
 .tecnologia h2{
@@ -218,8 +259,16 @@ p{
     background-color: transparent;
 }
 
+.tecnologia p{
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
 .tecnologia .card h3{
     color: #e8d9b5;
+    font-size: 22px;
+    margin-bottom: 8px;
 }
 
 .tecnologia .numero{
@@ -229,6 +278,43 @@ p{
 .final{
     text-align: center;
     background-color: #f5eddb;
+}
+
+.botao{
+    cursor: pointer;
+    font-size: 16px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.simulador {
+    background-color: #e8d9b5;
+    color: #173d45;
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.simulador label{
+    display: block;
+    margin-top: 20px;
+}
+
+.simulador input{
+    padding: 12px;
+    margin: 10px;
+    border: 1px solid #b08d46;
+    border-radius: 5px;
+    background-color: #f5eddb;
+    width: 200px;
+}
+
+.simulador button{
+    display: block;
+    margin: 20px auto;
+}
+
+#resultado{
+    font-weight: bold;
+    margin-top: 20px;
 }
 
 footer{
