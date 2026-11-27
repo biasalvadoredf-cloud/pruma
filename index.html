@@ -47,10 +47,10 @@
 				<p class="subtitulo">Nossa proposta</p>
 				<h2>Prever para proteger</h2>
 				<p>Inspirada nos desafios das Grandes Navegações, a PRUMA é uma proposta de sistema inteligente que busca identificar riscos relacionados às cordas, à distribuição de mercadorias e à estabilidade das embarcações.</p>
-				<button class="botao" onclick="mostrarTexto()">
+				<button class="botao" onclick="mostrarTexto(this)">
 					Saiba mais
 				</button>
-				<p id="informacao"></p>
+				<p id="informacao" style="display: none;">A PRUMA utiliza a análise de dados para antecipar os riscos e melhorar a segurança das embarcações.</p>
 			</div>
 		</section>
 		<section id="desafio">
@@ -129,21 +129,32 @@
 		</section>
 
 		<section class="simulador">
-			<h2>O equilíbrio a bordo</h2>
-			<p>Descubra como a distribuição de cargas pode
-				 influenciar o equilíbrio de uma embarcação</p>
 
-			<label>Peso à esquerda (kg):</label>
-			<input type="number" id="esquerda" min="0">
+			<div class="lado1">
+				<h2>O equilíbrio a bordo</h2>
+				<p>Descubra como a distribuição de cargas pode
+					influenciar o equilíbrio de uma embarcação</p>
 
-			<label>Peso à direita (kg):</label>
-			<input type="numer" id="direita" min="0">
+				<div class="inputs">
 
-			<button class="botao" onclick="verificarEquilibrio()">
-				Verificar equilíbrio
-			</button>
+					<label>Peso à esquerda (kg):</label>
+					<input type="number" id="esquerda" min="0">
 
-			<p id="resultado"></p>
+					<label>Peso à direita (kg):</label>
+					<input type="numer" id="direita" min="0">
+
+				</div>
+
+				<button class="botao" onclick="verificarEquilibrio()">
+					Verificar equilíbrio
+				</button>
+
+				<p id="resultado"></p>
+			</div>
+
+			<div class="lado2">
+				<img class="barquinho" src="img/barquinho.png" id="barco" alt="">
+			</div>
 
 		</section>
 		

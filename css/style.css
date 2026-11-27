@@ -87,7 +87,7 @@ p{
 .icone{
     width: 200px;
     align-items: center;
-    margin-left: 191px;
+    margin-left: 80px;
 }
 
 .inicio{
@@ -127,6 +127,7 @@ p{
     padding: 12px 25px;
     border: 1px solid #b08d46;
     border-radius: 10px;
+    text-align: left;
 }
 
 .botao:hover{
@@ -196,7 +197,7 @@ p{
     display: flex;
     flex-direction: column;
     gap: 15px;
-    width: 40%;
+    width: 100%;
 }
 
 .cards2 .card{
@@ -212,14 +213,23 @@ p{
 
 
 .card{
-    flex: 1;
     display: flex;
     flex-direction: column;
     text-align: center;
-    min-width: 230px;
+    align-items: center;
     padding: 25px;
     background-color: #f5eddb;
     border: 1px solid #b08d46;
+    width: 387px;
+
+}
+
+.card img{
+    display: block;
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 15px;
 }
 
 .card h3{
@@ -246,7 +256,7 @@ p{
 }
 
 .tecnologia-imagem{
-    width: 57%;
+    width: 500px;
     height: auto;
     display: block;
 }
@@ -290,7 +300,8 @@ p{
     background-color: #e8d9b5;
     color: #173d45;
     padding: 60px 10%;
-    text-align: center;
+    display: inline-flex;    
+
 }
 
 .simulador label{
@@ -304,19 +315,72 @@ p{
     border: 1px solid #b08d46;
     border-radius: 5px;
     background-color: #f5eddb;
-    width: 200px;
+    width: 135px;
+}
+
+.inputs{
+    display: flex;
+    justify-content: left;
 }
 
 .simulador button{
-    display: block;
     margin: 20px auto;
 }
 
 #resultado{
+    padding: 18px;
+    margin-top: 25px;
+    border-radius: 8px;
+    font-size: 17px;
     font-weight: bold;
-    margin-top: 20px;
+    text-align: center;
+    transition: 0.3s;
+    width: 300px;
 }
 
+#resultado.equilibrado{
+    background-color: #e1eadc;
+    color: #365b3c;
+    border: 1px solid #78916c;
+}
+
+#resultado.desequilibrado{
+    background-color: #f3ded5;
+    color: #943e2d;
+    border: 1px solid #b87560;
+}
+
+#resultado.aviso{
+    background-color: #f6eccd;
+    color: #92703c;
+    border: 1px solid #b08d46;
+}
+
+.barquinho{
+    width: 494px;
+}
+
+.lado2{
+    animation: flutuar 3s ease-in-out infinite;
+}
+
+@keyframes flutuar {
+    0%{
+        transform: translateY(0) rotate(-2deg);
+    }
+    50%{
+        transform: translateY(-8px) rotate(2deg);
+    }
+    100%{
+        transform: translateY(0) rotate(-2deg);
+    }
+}
+
+
+#barco{
+    transition: transform 0.6s ease-in-out;
+    transform-origin: center center;
+}
 footer{
     background-color: #173d45;
     color: #f5eddb;
@@ -329,27 +393,178 @@ footer p{
     font-size: 14px;
 }
 
-@media (max-width: 769px){
-    header{
+/* @media(max-width: 1440px){
+    .cabecalho-conteudo{
+        padding: 15px 5%;
+    }
+    .abertura{
+        padding: 80px 5%;
+    }
+
+    .sobre{
+        padding: 60px 5%;
+    }
+
+    .cards{
+        flex-direction: row;
+        gap: 25px;
+    }
+    
+    .cards .card{
+        padding: 30px;
+    }
+
+    .tecnologia-conteudo{
+        gap:40px
+    }
+
+    .simulador{
+        padding: 60px 5%;
+    }
+}
+
+@media(max-width:1024px){
+    .cabecalho-conteudo{
+        padding: 15px 4%;
+    }
+
+    .menu{
+        gap: 20;
+    }
+
+    .abertura{
+        padding: 60px 5%;
+    }
+
+    .inicio-texto{
+        max-width: 90%;
+    }
+
+    .cards{
+        flex-direction: row;
+        align-items: stretch;
         justify-content: center;
         gap: 15px;
     }
 
-    .inicio{
-        flex-direction: column;
-        text-align: center;
+    .cards .card p{
+        font-size: 16px;
     }
 
-    .inicio h1{
-        font-size: 38px;
+    .tecnologia-conteudo{
+        gap: 25px;
     }
 
-    .inicio img{
-        width: 90%;
+    .tecnologia-topicos{
+        width: 45%;
     }
 
-    section{
-        padding: 45px 6%;
+    .tec3{
+        width: 50%;
     }
-    
+
+    .simulador{
+        padding: 50px 5%;
+    }
+
+    #barco{
+        width: 280px;
+    }
+} */
+
+
+@media(max-width:768px){
+
+    html,body {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+    }
+
+    header,main,footer,section{
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .abertura{
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .inicio-texto{
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .sobre{
+        width: 100%;
+    }
+
+    .cards .card{
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .tecnologia{
+        width: 100%;
+    }
+
+    .simulador{
+        width: 100%;
+    }
+
+    .tecnologia-topicos{
+        width: 100%;
+    }
+
+    .tec3{
+        width: 100%;
+    }
+
+    .painel-simulador{
+        width: 100%;
+    }
+
+    #barco{
+        width: 250px;
+    }
+}
+
+@media(max-width: 425px){
+
+    header, main, footer{
+        width: 100%;
+        max-width: 100%;
+    }
+    .abertura{
+        width: 100%;
+        max-width: 100%;
+        background-size: cover;
+        background-position: center;
+    }
+    .cards .card{
+        width: 100%;
+    }
+
+    .cards .card img{
+        width: 110px;
+    }
+
+    .simulador input{
+        width: 100%;
+    }
+
+    #barco{
+        width: 220px;
+    }
+}
+
+@media (max-width: 376px) {
+    .cards .card img{
+        width: 100px;
+    }
+
+    #barco{
+        width: 200px;
+    }
 }
